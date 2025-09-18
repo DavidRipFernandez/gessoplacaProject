@@ -1,0 +1,6 @@
+@GessoplacaProject.Server_HostAddress = http://localhost:5198
+
+GET {{GessoplacaProject.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

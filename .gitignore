@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build / artefactos .NET
+bin/
+obj/
+[Ll]og/
+[Ll]ogs/
+
+# Rider/Resharper/JetBrains
+.idea/
+*.DotSettings.user
+_ReSharper*/
+
+# Node / Frontend (para React o ClientApp)
+node_modules/
+**/node_modules/
+dist/
+build/
+.vite/
+
+# Otros
+*.swp
+*.DS_Store
